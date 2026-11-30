@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools >= 68.2.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppest"
+version = "0.1.0"
+description = "Visualise results for ppEST experiments"
+readme = "README.md"
+requires-python = ">=3.12.0, <3.13"
+dependencies = [
+  "biopandas",
+  "biopython",
+  "captum",
+  "click",
+  "matplotlib-venn",
+  "numpy",
+  "openpyxl",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+  "torch",
+  "transformers",
+]
+
+[dependency-groups]
+dev = [
+  "black",
+  "ruff",
+]
+typing = [
+  "python-lsp-server",
+]
+notebook = [
+  "ipykernel",
+  "ipython",
+  "jupyter",
+  "matplotlib",
+  "nglview",
+  "notebook",
+  "umap-learn",
+]
+all = [
+  {include-group = "dev"},
+  {include-group = "typing"},
+  {include-group = "notebook"},
+]
