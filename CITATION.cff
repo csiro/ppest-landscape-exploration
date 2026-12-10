@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+type: software
+title: "Data-Efficient Exploration of Enzyme Function Using Family-Specific Machine Learning"
+message: "If you use this software or accompanying data, please cite it using the metadata from this file."
+version: "1.0.0"
+license: BSD-3-Clause
+authors:
+  - family-names: Ahmed
+    given-names: Hafna
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+    orcid: https://orcid.org/0000-0002-9153-2699
+  - family-names: Bender
+    given-names: Asher
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+    orcid: https://orcid.org/0000-0002-4001-2976
+  - family-names: Wijesinghe
+    given-names: Asiri
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Zhu
+    given-names: Allen
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Zhang
+    given-names: Lu
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Gebbie
+    given-names: Leigh
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Marsh
+    given-names: Adrian
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Ishitate
+    given-names: Chie
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Holdsworth
+    given-names: William
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Jones
+    given-names: Candice
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Warden
+    given-names: Andrew C.
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Power
+    given-names: Helen
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  - family-names: Ong
+    given-names: Cheng Soon
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+    orcid: https://orcid.org/0000-0002-2302-9733
+  - family-names: Steinberg
+    given-names: Daniel
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+    orcid: https://orcid.org/0000-0003-1887-5115
+  - family-names: Speight
+    given-names: Robert E.
+    affiliation: Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+    orcid: https://orcid.org/0000-0003-4161-8272

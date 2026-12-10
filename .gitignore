@@ -1,0 +1,11 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Distribution / packaging
+*.egg-info/
+
+# Virtual environments
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
