@@ -1,8 +1,9 @@
 # Data
 
 This directory contains the dataset for the PpEST functional landscape study,
-organised into the canonical reference dataset, feature-importance attribution
-assets, and iterative-sampling simulation assets.
+organised into the canonical reference dataset, quality-control and
+reproducibility assets, feature-importance attribution assets, and
+iterative-sampling simulation assets.
 
 ## Reference data
 
@@ -14,6 +15,21 @@ indexed by NCBI accession number for seamless joining.
 Detailed documentation for the reference data files, including sequence-derived
 features (embeddings, clusters) and experimental assay results, can be found in
 [`data/reference/README.md`](reference/README.md).
+
+## Quality-control & reproducibility assets
+
+The **[Quality-control & reproducibility assets](quality_control/README.md)**
+directory contains the individual post-quality-control replicate well
+measurements for plate controls (`Blank`, `eGFP`, `Commercial Esterase`,
+`Purified N169`, `PpEST`, `N169`, `Commercial 230`, `PpEST 230`, and `N169 230`)
+and the three-campaign inter-plate repeat screens (`original`, `repeats-1`, and
+`repeats-2`) needed to reproduce **Supplementary Figure 3** in
+[`notebooks/visualise_control_data.ipynb`](../notebooks/visualise_control_data.ipynb)
+and **Supplementary Figure 4** in
+[`notebooks/validate_plate_reproducibility.ipynb`](../notebooks/validate_plate_reproducibility.ipynb).
+
+Detailed documentation for these files is provided in
+[`data/quality_control/README.md`](quality_control/README.md).
 
 ## Feature importance assets
 

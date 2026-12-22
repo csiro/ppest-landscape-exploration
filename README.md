@@ -6,7 +6,7 @@ This repository provides custom Python code, trained attribution checkpoints,
 and analysis notebooks accompanying the study *"Data-Efficient Exploration of
 Enzyme Function Using Family-Specific Machine Learning"*. It implements
 sequence-only convolutional neural networks (CNNs), residue-level Integrated
-Gradients attribution, batched active-learning simulations, and visualization
+Gradients attribution, batched active-learning simulations, and visualisation
 pipelines for exploring functional diversity across the PpEST-like clade of
 SGNH-hydrolase polyesterases.
 
@@ -93,6 +93,12 @@ is organised into self-contained tiers:
   ESM-2 embeddings, UMAP/CD-HIT cluster assignments, assay replicates and
   summary statistics, cohort labels, derived task targets, and model
   predictions.
+- **Quality-Control & Reproducibility Assets
+  ([`data/quality_control/`](data/quality_control/README.md)):** Individual
+  post-quality-control well measurements for screening and validation assay
+  controls (`PpEST_control_replicates.csv`) and multi-campaign inter-plate
+  repeat screens (`PpEST_repeat_replicates.csv`) required to reproduce
+  Supplementary Figures 3 and 4.
 - **Feature Importance Assets
   ([`data/feature_importance/`](data/feature_importance/README.md)):** Trained
   PyTorch CNN-ensemble checkpoints, the AlphaFold 3 structural model of the
@@ -159,6 +165,8 @@ uv run --group notebook jupyter notebook
 | Supplementary Item | Title / Content | Notebook | Primary Output Artefacts |
 | :--- | :--- | :--- | :--- |
 | **Supplementary Figure 1** | Pairwise and nearest-neighbour sequence identity distribution within the PpEST clade | [`sequence_identity_distributions.ipynb`](notebooks/sequence_identity_distributions.ipynb) | `notebooks/figures/figure_S01_sequence_identity/figure_S01.{png,svg}` |
+| **Supplementary Figure 3** | Performance of assay controls across screening and validation campaigns | [`visualise_control_data.ipynb`](notebooks/visualise_control_data.ipynb) | `notebooks/figures/figure_S03_control_data/figure_S03.{png,svg}` |
+| **Supplementary Figure 4** | Reproducibility of enzyme activity measurements across screening plates | [`validate_plate_reproducibility.ipynb`](notebooks/validate_plate_reproducibility.ipynb) | `notebooks/figures/figure_S04_plate_reproducibility/`<br>`figure_S04{a..e}_*.{png,svg}`, `figure_S04_combined.{png,svg}` |
 | **Supplementary Figure 5** | Mean-variance relationship of high-throughput lysate assays | [`assay_exploration.ipynb`](notebooks/assay_exploration.ipynb) | `notebooks/figures/figure_S05_mean_variance_maxV/figure_S05_mean_vs_std.{png,svg}` |
 | **Supplementary Figure 6** | Distribution of functional properties across sequence clusters | [`activity_analysis_cluster.ipynb`](notebooks/activity_analysis_cluster.ipynb) | `notebooks/figures/figure_S06_function_sequence_cluster/`<br>`figure_S06{a,b,c}_*_per_cluster_violin.{png,svg}` |
 | **Supplementary Figure 7** | Distribution of functional properties across taxonomic groups | [`activity_analysis_taxonomy.ipynb`](notebooks/activity_analysis_taxonomy.ipynb) | `notebooks/figures/figure_S07_function_taxonomy/`<br>`figure_S07{a,b,c}_*_per_class_violin.{png,svg}` |
